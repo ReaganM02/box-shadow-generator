@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+   @apply grid grid-cols-1 bg-zinc-100
+}

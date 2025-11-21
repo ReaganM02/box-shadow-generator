@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+      "module": "ESNext",
+        "outDir": "./assets/dist",
+          "rootDir": "./assets/ts",
+            "strict": true,
+              "esModuleInterop": true,
+                "skipLibCheck": true
+  },
+}
